@@ -346,5 +346,9 @@
   "move_PLTR_2026-11-28": true,
   "move_PLTR_2026-12-02": true,
   "move_COIN_2026-12-02": true,
-  "move_AMD_2026-12-02": true
+  "move_AMD_2026-12-02": true,
+  "move_NVDA_2026-12-04": true,
+  "move_COIN_2026-12-04": true,
+  "chg10_COIN_2026-12-04": true,
+  "move_AMD_2026-12-04": true
 }
