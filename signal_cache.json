@@ -353,5 +353,9 @@
   "move_AMD_2026-12-04": true,
   "move_NVDA_2026-12-05": true,
   "move_COIN_2026-12-05": true,
-  "move_AMD_2026-12-05": true
+  "move_AMD_2026-12-05": true,
+  "move_NVDA_2026-12-08": true,
+  "move_TSLA_2026-12-08": true,
+  "chg10_TSLA_2026-12-08": true,
+  "move_COIN_2026-12-08": true
 }
